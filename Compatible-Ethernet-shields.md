@@ -23,4 +23,5 @@ The following Ethernet shields and breakout boards are known to be compatible wi
 
 The following shields and breakout boards are known to be incompatible with ConfigurableFirmata.
 
-- Add as discovered...
+- [Generic ENC28J60 ethernet shields](http://www.ebay.com/itm/like/331772083266?lpid=82&chn=ps&ul_noapp=true). Note that the 6-pin ICSP header is on the top rather than the bottom of the shield. It will not work with most Arduino boards for this reason since those pins are required to make the SPI connection to the Arduino board.
+- Add additional shields and breakout boards as discovered...
