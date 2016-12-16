@@ -1,6 +1,6 @@
 Not all Ethernet shields are compatible with ConfigurableFirmata. Some of the cheap clones for example don't break out the right headers.
 
-The following Ethernet shields known to be compatible with ConfigurableFirmata
+The following Ethernet shields and breakout boards are known to be compatible with ConfigurableFirmata
 
 - [Official Arduino Ethernet shield v2](https://www.arduino.cc/en/Main/ArduinoEthernetShield)
 - [Official Arduino Ethernet shield v1](https://www.arduino.cc/en/Main/ArduinoEthernetShieldV1)
