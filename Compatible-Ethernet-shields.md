@@ -12,4 +12,4 @@ The following Ethernet shields and breakout boards are known to be compatible wi
 **Note about generic ethernet shields**
 
 - The shield must break out the 6-pin ICSP header on the bottom of the shield
-- For some Arduino boards (especially newer boards), a compatible generic ethernet shield should include an IOREF pin next to the reset pin as well as SDA and SCL pins on the opposite side of the board (see the layout for the Arduino Ethernet Shield v2 for an example). If your board has these pins, your shield probably should too.
+- For some Arduino boards (especially newer boards), a compatible generic ethernet shield should include an IOREF pin next to the reset pin as well as SDA and SCL pins on the opposite side of the board just above the AREF pin (see the layout for the Arduino Ethernet Shield v2 for an example). If your board has these pins, your shield probably should too.
