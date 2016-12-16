@@ -17,7 +17,7 @@ The following Ethernet shields and breakout boards are known to be compatible wi
 - The shield must break out the 6-pin ICSP header on the bottom of the shield
 - For some Arduino boards (especially newer boards), a compatible generic ethernet shield should include an IOREF pin next to the reset pin as well as SDA and SCL pins on the opposite side of the board just above the AREF pin (see the layout for the Arduino Ethernet Shield v2 for an example). If your board has these pins, your shield probably should too.
 
-*Note that the [UIPEthernet library](https://github.com/ntruchsess/arduino_uip) required for the ENC28J60 shields and breakout boards consumes substantially more memory than the WIZ5100 and WIZ5500 shields and boards, so even though the ENC28J60 boards may be cheaper there is a high cost in terms of memory.*
+*Note that the [UIPEthernet library](https://github.com/ntruchsess/arduino_uip) required for the ENC28J60 shields and breakout boards consumes substantially more memory than the Arduino Ethernet library used for the WIZ5100 and WIZ5500 shields and boards, so even though the ENC28J60 boards may be cheaper there is a high cost in terms of memory.*
 
 ## Incompatible shields and breakout boards
 
