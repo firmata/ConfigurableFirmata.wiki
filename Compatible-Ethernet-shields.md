@@ -1,5 +1,7 @@
 Not all Ethernet shields are compatible with ConfigurableFirmata. Some of the cheap clones for example don't break out the right headers.
 
+## Compatible shields and breakout boards
+
 The following Ethernet shields and breakout boards are known to be compatible with ConfigurableFirmata
 
 - [Official Arduino Ethernet shield v2](https://www.arduino.cc/en/Main/ArduinoEthernetShield)
@@ -13,3 +15,9 @@ The following Ethernet shields and breakout boards are known to be compatible wi
 
 - The shield must break out the 6-pin ICSP header on the bottom of the shield
 - For some Arduino boards (especially newer boards), a compatible generic ethernet shield should include an IOREF pin next to the reset pin as well as SDA and SCL pins on the opposite side of the board just above the AREF pin (see the layout for the Arduino Ethernet Shield v2 for an example). If your board has these pins, your shield probably should too.
+
+## Incompatible shields and breakout boards
+
+The following shields and breakout boards are known to be incompatible with ConfigurableFirmata.
+
+- Add as discovered...
