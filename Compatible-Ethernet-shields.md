@@ -7,9 +7,9 @@ The following Ethernet shields and breakout boards are known to be compatible wi
 - [DFRobot XBoard V2](https://www.dfrobot.com/index.php?route=product/product&product_id=564#.VeSD5tNViko)
 - [Generic W5100 ethernet shields*](https://www.amazon.com/JBtek-Ethernet-Micro-sd-Arduino-Duemilanove/dp/B00RIKTVOG/)
 
-*There are likely additional boards, please add them to the list above.*
+*There are likely additional compatible shields and breakout boards, please add them to the list above when discovered.*
 
 **Note about generic ethernet shields**
 
 - The shield must break out the 6-pin ICSP header on the bottom of the shield
-- For some Arduino boards, a compatible generic ethernet shield should include an IOREF pin next to the reset pin as well as SDA and SCL pins on the opposite side of the board (see the layout for the Arduino Ethernet Shield v2 for an example).
+- For some Arduino boards (especially newer boards), a compatible generic ethernet shield should include an IOREF pin next to the reset pin as well as SDA and SCL pins on the opposite side of the board (see the layout for the Arduino Ethernet Shield v2 for an example). If your board has these pins, your shield probably should too.
