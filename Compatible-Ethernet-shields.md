@@ -2,4 +2,14 @@ Not all Ethernet shields are compatible with ConfigurableFirmata. Some of the ch
 
 The following Ethernet shields known to be compatible with ConfigurableFirmata
 
-- Official Arduino Ethernet shield
+- [Official Arduino Ethernet shield v2](https://www.arduino.cc/en/Main/ArduinoEthernetShield)
+- [Official Arduino Ethernet shield v1](https://www.arduino.cc/en/Main/ArduinoEthernetShieldV1)
+- [DFRobot XBoard V2](https://www.dfrobot.com/index.php?route=product/product&product_id=564#.VeSD5tNViko)
+- [Generic W5100 ethernet shields*](https://www.amazon.com/JBtek-Ethernet-Micro-sd-Arduino-Duemilanove/dp/B00RIKTVOG/)
+
+**There are likely additional boards, please add them to the list above.**
+
+*Note about generic ethernet shields*
+
+- The shield must break out the 6-pin ICSP header on the bottom of the shield
+- For some Arduino boards, a compatible generic ethernet shield should include an IOREF pin next to the reset pin as well as SDA and SCL pins on the opposite side of the board (see the layout for the Arduino Ethernet Shield v2 for an example).
